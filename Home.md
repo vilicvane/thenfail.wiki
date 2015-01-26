@@ -1,1 +1,1 @@
-Welcome to the thenfail wiki!
+ThenFail is a Promises/A+ implementation written in TypeScript.
