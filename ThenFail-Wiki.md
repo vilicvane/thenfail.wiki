@@ -1,0 +1,1 @@
+ThenFail is a Promises/A+ implementation written in TypeScript.
